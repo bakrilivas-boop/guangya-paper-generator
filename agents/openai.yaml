@@ -1,0 +1,4 @@
+interface:
+  display_name: "Guangya Paper Generator"
+  short_description: "Generate Guangya course papers."
+  default_prompt: "Use $guangya-paper-generator to generate a new Guangya Wisdom course paper from my template and student information."

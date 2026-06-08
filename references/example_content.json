@@ -1,0 +1,25 @@
+{
+  "title_cn": "广亚智慧与专业成长研究",
+  "subtitle_cn": "——以应用型人才培养为中心",
+  "title_en": "Guangya Wisdom and Professional Growth",
+  "author_en": "Liang Jiawen",
+  "unit_cn": "郑州升达经贸管理学院 信息工程学院，河南郑州 451191",
+  "unit_en": "School of Information Engineering, Zhengzhou Shengda University of Economics, Business and Management, Zhengzhou 451191, Henan, China",
+  "abstract_cn": "本文以《广亚智慧》课程内容为基础，梳理王广亚先生办学理念中的应用导向、养成教育和价值育人思想，分析其对大学生专业学习和实践能力培养的启示。研究认为，广亚智慧能够帮助学生在做人、做事和专业成长之间建立稳定联系。",
+  "keywords_cn": ["王广亚", "广亚智慧", "应用型教育"],
+  "abstract_en": "Based on the course Guangya Wisdom, this paper examines Wang Guangya's educational ideas, including application-oriented education, habit formation, and value education. It argues that Guangya wisdom helps students connect moral cultivation, practical work, and professional growth.",
+  "keywords_en": ["Wang Guangya", "Guangya wisdom", "application-oriented education"],
+  "clc": "G642；TP3",
+  "paragraphs": [
+    {"text": "一、王广亚教育理念的现实启示", "heading": true},
+    {"text": "王广亚先生的办学理念形成于艰苦求学和长期办学实践之中，体现了勤俭朴实、自力更生、服务社会的价值追求。对大学生而言，这些理念不仅是课程知识点，也是理解专业学习意义的重要依据。", "heading": false},
+    {"text": "二、广亚智慧与专业学习结合", "heading": true},
+    {"text": "应用型教育要求学生把课堂知识转化为解决实际问题的能力。计算机专业学生应在程序设计、数据库、网络安全和软件工程训练中坚持规范、品质和绩效，使专业能力服务于真实需求。", "heading": false},
+    {"text": "三、结语", "heading": true},
+    {"text": "广亚智慧提醒学生在学习中重视做人、做事和服务社会。只有把道德修养、专业训练和实践责任结合起来，才能成长为适应时代需要的应用型人才。", "heading": false}
+  ],
+  "references": [
+    "[1] 王广亚.升达与我[M].郑州：河南人民出版社，2003.",
+    "[2] 王广亚.三本教育思想——我的办学理念与实践[M].郑州：河南人民出版社，2005."
+  ]
+}
